@@ -5,7 +5,7 @@ The aim of the project is to construct a reference genome for the _Leptospirillu
 The data consists of long-read sequences from PacBio (SMRT). The mRNA is RNA-seq pair-end data from Illumina, three samples from the continues culture and two from the batch culture. The protein were identified with chromatography, but I am not sure about this part get. 
 
 The analysis I plan to run is (the big stuff):
-1. Quality check of the data with **FastQ**.
+1. Quality check of the data.
 2. Genome assembly with **Canu**. In the paper they used HGAP3 which is a workflow developed specifically for PacBio long-reads. As I understand it, Canu can be used as the assembler in this workflow. In the paper they did a polish with **Quiver**.
 3. Quality assessment of the assembly with **QUAST** and **MUMmerplot**.
 4. Genome annotation with **Prokka** and possible **EggNOGmapper**. In the paper they constructed a database of related genomes and used a few other databases to blast the annotated proteins against to do functional annotation. 
