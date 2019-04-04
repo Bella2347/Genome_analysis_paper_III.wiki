@@ -26,21 +26,21 @@ The RNA-seq mapping with BWA takes about 5 hours. During that time I can not do 
 
 The files will be organised as follows. They will be named acoriding to what-was-done_origin.
 - git repository
- - code
- - notes
+-- code
+-- notes
 - DNA
- - assembly
-  - 1. pre-quality control
-  - 2. assembly
-  - 3. polishing
-  - 4. post-quality controll
- - annotation
-  - 1. prokka
-  - 2. EggNOGmapper
- - comparison
+-- assembly
+--- 1. pre-quality control
+--- 2. assembly
+--- 3. polishing
+--- 4. post-quality controll
+-- annotation
+--- 1. prokka
+--- 2. EggNOGmapper
+-- comparison
 - RNA-seq
- - quality check
- - trimming
- - mapping
- - quantification
+-- quality check
+-- trimming
+-- mapping
+-- quantification
 - differential expression analysis
