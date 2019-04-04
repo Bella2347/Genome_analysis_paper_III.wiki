@@ -1,3 +1,6 @@
+The DNA data can be found at: https://www.ncbi.nlm.nih.gov/Traces/study/?acc=ERP023978
+The RNA data can be found at: https://www.ncbi.nlm.nih.gov/Traces/study/?acc=ERP024141
+
 # Quality assessment
 The quality of the reads can be checked with FastQC. Information about FastQC can be found at: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/
 
