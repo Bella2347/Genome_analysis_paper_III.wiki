@@ -1,4 +1,4 @@
-Paper III: Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species _Leptospirillum ferriphilumT_
+# Paper III: Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species _Leptospirillum ferriphilumT_
 
 The aim of the project is to construct a reference genome for the _Leptospirillum ferriphilumT_ and to compare the transcriptome and protein expression of two different environment. The first environment if from a continuously grown culture and the second one from a bioleaching culture containing chalcopyrite.
 
