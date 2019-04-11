@@ -10,3 +10,7 @@ I will do a quality check with FastQC for practice even though it is not nesseca
 
 # Assembly with Canu
 This page explains how to use Canu: https://canu.readthedocs.io/en/latest/quick-start.html
+
+# Quality assessment
+QUAST: http://quast.bioinf.spbau.ru/manual.html#sec3.2
+MUMmer: http://mummer.sourceforge.net/manual/#aligningdraft
