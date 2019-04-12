@@ -3,6 +3,12 @@ The assembly was done during the night. The longest contig lenght is about 2,57 
 
 I added README files to the directories with the data and analysis and updated the git directories with files on how the QUAST and MUMmer assessments were called.
 
+Looked at the MUMmer plot. It was my own computer that were the problem. I should align my assembly to the assembly in the papper to see why my assembly is longer, what have been added. And also, the reference genome is the assembled genome from the paper. 
+
+I started to look at Prokka and what parameters to use. I also divided the contigs into separate fasta files so I can blast them individualy and see where they come from. I started to look at blast and how to use that to compare my assembly to the paper. 
+
+Next step is to find the difference between my assembly and the paper and then annotate the asembly.
+
 # 11/4/19
 Wrote a sbatch script for the canu assembly. First I tried it in the interactive mode to see that it worked, I discovered some small errors and corrected them before submitting the job.
 
