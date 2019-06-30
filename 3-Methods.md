@@ -8,7 +8,7 @@ The quality was assessed with QUAST using the default options. It found that the
 
 The quality of the assembly was also assessed using MUMmer. For reference I used the assembly from the paper which were found in the course directory. I used nucmer which produced an output which could be visualized with MUMmerplot. The MUMmerplot showed a reverse alignment to the reference and indicated that the assembly was circular.
 
-** Figure of mummerplot **
+![Mummerplot of the assembly using the paper assembly as reference.](https://github.com/Bella2347/Genome_analysis_paper_III/blob/master/figures/1_mummerplot.png)
 
 
 # 3.2 Annotation
