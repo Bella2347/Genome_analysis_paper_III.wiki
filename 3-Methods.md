@@ -1,5 +1,5 @@
 # 3.1 Assembly
-The assembly was done using Canu using [this](https://github.com/Bella2347/Genome_analysis_paper_III/blob/master/code/1_dna_assembly/canu_assembly.sh) script. The genome size was set to 2.4mbp, the size of the draft genome. I did this because if I did not have the paper this would be the number to go after. stopOnReadQuality were set to false so that the assembly would not stop if the quality droped. 
+The assembly was done using Canu using [this](https://github.com/Bella2347/Genome_analysis_paper_III/blob/master/code/1_dna_assembly/canu_assembly.sh) script. The genome size was set to 2.4mbp, the size of the draft genome. I did this because if I did not have the paper this would be the number to go after. stopOnReadQuality were set to false so that the assembly would not stop if the quality dropped. 
 
 The assembly took 12:15:23 h/m/s and resulted in 7 contigs, were the longest was 2,573,728 bp.
 
