@@ -1,4 +1,12 @@
 # 4.1 Assembly #
+| Length | Number of contigs | Longest contig | N50 | GC (%) |
+| ------ | ----------------- | -------------- | --- | ------ |
+| 2,738,298| 7               | 2,573,728 | 2,573,728 | 53.78 |
+
+The assembly was acceptable. The length was almost the same as the assembly in the paper and the GC content were also close. I have only looked at the longest contig. In the paper they got 2 contigs but because of low coverage for the second one they did not look further into it, I therefore disregared the other contigs in my assembly. 
+
+I wanted to do a quality check with FastQC on the DNA-reads before the assembly but from what I could read they did not do a quality check on the reads in the paper, the quality assessment was done in the pipline for the assembly. I also read that FastQC is not suitable for PacBio data. The assembly was done with Canu and Canu does three steps where the first one is correction, then trimming and lastly assembly. That means that Canu already has a way of assessing the quality of the reads. But I also used the stopOnReadQuality parameter which stoped the assembly from terminating when the quality droped which suggest that the quality control and trimming done by Canu was not enough. I might have been better to not include the stopOnReadQuality parameter and see what induced the assembly to stop and then address the quality problem that seems to be present. 
+
 
 # 4.2 Annotation #
 
