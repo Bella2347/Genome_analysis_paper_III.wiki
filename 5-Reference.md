@@ -1,0 +1,1 @@
+Mi S, Song J, Lin J, Che Y, Zheng H, Lin J. 2011. Complete genome of Leptospirillum ferriphilum ML-04 provides insight into its physiology and environmental adaptation. The Journal of Microbiology 49: 890–901.
