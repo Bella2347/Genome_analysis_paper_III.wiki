@@ -6,7 +6,7 @@ The assembly took 12:15:23 h/m/s and resulted in 7 contigs, were the longest was
 ## 3.1.1 Assessing the Quality of the Assembly
 The quality was assessed with QUAST using the default options. It found that the N50 was equal to the longest contig and that L50 was 1. The GC content were 53.78.
 
-The quality of the assembly was also assessed using MUMmer. For reference I used the assembly from the paper which were found in the course directory. I used nucmer which produced an output which could be visualized with MUMmerplot. The MUMmerplot showed a reverse alignment to the reference and indicated that the assembly was circular.
+The quality of the assembly was also assessed using MUMmer. For reference I used the assembly from the paper which were found in the course directory. I used nucmer which produced an output which could be visualized with MUMmerplot. The MUMmerplot below shows a reverse alignment to the reference and indicated that the assembly is circular.
 
 ![Mummerplot of the assembly using the paper assembly as reference.](https://github.com/Bella2347/Genome_analysis_paper_III/blob/master/figures/1_mummerplot.png)
 
@@ -32,14 +32,16 @@ There were 20 RNA-seq files. 8 files were from the 2 batch samples (4 from each 
 
 ## 3.3.1 Quality Assessment
 The quality was checked with FastQC. FastQC was run on the file: batch_14B_31_1.fastq.gz. The result from FastQC showed that it would be possible to trim on leading and trailing on a quality of 28.
-** insert figure of fastQC **
+
+![Per base quality before trimming.](https://github.com/Bella2347/Genome_analysis_paper_III/blob/master/figures/per_base_quality.png)
 
 ## 3.3.2 Trimming
 Trimmomatic was run on batch_14B_31_1.fastq.gz and batch_14B_31_2.fastq.gz with the parameters: trimming on leading and trailing with a quality below 28. A minimum length of 36, using phred33 and the adapters TruSeq3.PE.fa (the file they used for the adaptors in the paper).
 
 ## 3.3.3 Quality assessment of Trimmed Reads
 After the trimming the quality of the output file trimmed_batch_14B_31_1_paired.fastq.gz was checked with FastQC again to see if the quality had improved, which it had.
-** insert image of fastQC **
+
+![Per base quality after trimming.](https://github.com/Bella2347/Genome_analysis_paper_III/blob/master/figures/trimmed_per_base_quality.png)
  
 ## 3.3.4 Mapping
 The mapping was done using BWA using the Prokka annotation. Since the files generated from the mapping were so big samtools were used on the output to sort and convert the output to bam-files. 
