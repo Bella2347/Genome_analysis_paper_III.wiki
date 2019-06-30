@@ -1,10 +1,10 @@
-# 5.1 Assembly
+# 4.1 Assembly
 
-# 5.2 Annotation
+# 4.2 Annotation
 
-# 5.3 Differential Expression
+# 4.3 Differential Expression
 
-# 5.4 Comparison with the Paper, YSK and ML-04 Assemblies
+# 4.4 Comparison with the Paper, YSK and ML-04 Assemblies
 
 |                                  | This assembly | DSM 14647^T | YSK       | ML-04      |
 | -------------------------------- | -------------- | ----------- | --------- | ---------- |
@@ -17,4 +17,4 @@
 | rRNA                             |                | 6           |           | 2          |
 | tRNA                             |                | 48          |           | 48         |
 
-# 5.5 Final Thoughts
+# 4.5 Final Thoughts
